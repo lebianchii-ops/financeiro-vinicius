@@ -1,3 +1,5 @@
+> 🚨 **SKU nunca aparece sozinho:** todo `LB…` sempre com o NOME do produto ao lado (`LB00566A — Kit 8 Copos Team Bride Rose Gold`) — em resposta, tabela, erro de script, painel. Ela não decora SKU. Regra Nº 1 item 0 do CLAUDE.md global.
+
 # Financeiro — Bruna & Vinicius
 
 App Streamlit de acerto de contas entre a Bruna e o Vinicius (compra de mercadoria,

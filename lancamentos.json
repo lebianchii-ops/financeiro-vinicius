@@ -1,5 +1,27 @@
 [
   {
+    "id": "b931438c",
+    "data": "2026-12-16",
+    "tipo": "Gasto Empresarial",
+    "status": "Pendente",
+    "quem_arcou": "Bruna",
+    "descricao": "Repelente & Lenço",
+    "fornecedor": "",
+    "referencia": "",
+    "comprovante": "",
+    "comprovante_b64": "",
+    "valor_total": 152.0,
+    "divisao": "Meio a Meio",
+    "pct_bruna": 50.0,
+    "valor_liquido": 76.0,
+    "sku": "",
+    "qtd": 1,
+    "valor_unit": 152.0,
+    "categoria": "💼 Empresarial",
+    "obs": "6 Repelentes\n240 Lenços",
+    "criado_em": "2026-12-16T08:15:48.483924"
+  },
+  {
     "id": "48185324",
     "data": "2026-11-30",
     "tipo": "Compra Mercadoria",

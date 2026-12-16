@@ -2,3 +2,4 @@
 comprovantes/
 *.pyc
 __pycache__/
+dashboard_local.log

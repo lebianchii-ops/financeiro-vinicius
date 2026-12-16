@@ -18,7 +18,10 @@ transferencia de estoque, emprestimos, acertos por Pix).
   disser que "nao abre", quase sempre e isso — esperar, nao consertar.
   ⚠️ **`curl` devolvendo 200 NAO prova que o app esta no ar** — a casca do Streamlit responde
   200 igual estando dormindo (errei exatamente isso em 15/08). So abrir e ler o conteudo prova.
-- **Rodar local:** `rodar_dashboard.bat`
+- **Rodar local:** atalho da Area de Trabalho → `wscript.exe abrir_dashboard_oculto.vbs`
+  (desde 16/12/2026, sem janela preta, a pedido da Bruna): liga o app escondido se a porta 8503
+  nao responder e abre o navegador; erros em `dashboard_local.log`. O `rodar_dashboard.bat`
+  continua existindo, mas o atalho nao usa mais.
 - **Dados:** `lancamentos.json` **no proprio repo**, lidos e gravados pela GitHub
   Contents API (`carregar()` / `salvar()` em `dashboard.py`) — igual ao painel da
   funcionaria. O disco do Streamlit Cloud e descartavel; sem isso os lancamentos
@@ -230,7 +233,7 @@ privados.
   ou o form de Lancar) para checar duplicata por conteudo+timestamp antes de criar
   registro novo — nao feita nesta sessao, so o dado corrigido.
 - Atalho "Financeiro Bruna & Vinicius" na Area de Trabalho aponta pro app local
-  (`rodar_dashboard.bat`, porta 8503), nao pro Streamlit Cloud — se aparecer "nao esta
+  (`abrir_dashboard_oculto.vbs`, porta 8503), nao pro Streamlit Cloud — se aparecer "nao esta
   rodando", confirmar com `Get-NetTCPConnection -LocalPort 8503` antes de subir de novo
   (`cmd /c start` nao funciona em ambiente sandbox do Claude Code; `Start-Process` do
   PowerShell funciona).

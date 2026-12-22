@@ -1,5 +1,27 @@
 [
   {
+    "id": "62c9c299",
+    "data": "2026-12-21",
+    "tipo": "Gasto Empresarial",
+    "status": "Pendente",
+    "quem_arcou": "Bruna",
+    "descricao": "Bomba P/ Encher Boia",
+    "fornecedor": "Megascheins",
+    "referencia": "",
+    "comprovante": "",
+    "comprovante_b64": "",
+    "valor_total": 200.0,
+    "divisao": "Meio a Meio",
+    "pct_bruna": 50.0,
+    "valor_liquido": 100.0,
+    "sku": "",
+    "qtd": 1,
+    "valor_unit": 200.0,
+    "categoria": "💼 Empresarial",
+    "obs": "",
+    "criado_em": "2026-12-21T21:01:20.468953"
+  },
+  {
     "id": "eedd5f42",
     "data": "2026-12-19",
     "tipo": "Transferência Estoque",
